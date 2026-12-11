@@ -32,5 +32,5 @@ require (
 
 require (
 	github.com/dustin/go-humanize v1.1.0 // indirect
-	golang.org/x/sys v0.50.0
+	golang.org/x/sys v0.51.0
 )
